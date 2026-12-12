@@ -34,7 +34,7 @@ All of it is kept in a local database on your PC, in the app's private storage u
 By default, **nothing is sent to us or to any third party** by Clyct.
 
 - **Sign-in name.** The email-shaped sign-in name is a local label. Clyct does not verify it and does not send email.
-- **Live website scanning is turned off** in this beta.
+- **Website assessments.** When you run one for a website with a current authorization record, Clyct sends GET/HEAD requests **from your PC to that authorized site only** (same-origin scope, rate-bounded). Nothing is sent to us. On PCs where Windows blocks the scan helper, assessments are unavailable.
 - **Optional AI helper.** It is off by default. If an advanced user turns it on, it can only talk to an Ollama service running on the same PC (loopback address).
 - **Files you create.** Reports, diagnostics files and recovery backups are saved where you choose. Sharing them is up to you.
 
