@@ -1,2 +1,4 @@
 title: Clyct
 description: Local-first security workflow for web agencies
+kramdown:
+  smart_quotes: ["apos", "apos", "quot", "quot"]
